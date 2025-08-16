@@ -1,0 +1,61 @@
+:root {
+    --brand: #2563eb;
+    --accent: #ea580c
+}
+
+body {
+    background: #0b1020;
+    color: #e5e7eb
+}
+
+a {
+    color: var(--accent)
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem
+}
+
+.card {
+    background: #0f172a;
+    border: 1px solid #1f2937;
+    border-radius: 1rem;
+    padding: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .3)
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse
+}
+
+.table th,
+.table td {
+    padding: .6rem;
+    border-bottom: 1px solid #1f2937;
+    text-align: left
+}
+
+.badge {
+    display: inline-block;
+    padding: .2rem .5rem;
+    border-radius: .5rem;
+    background: #1f2937
+}
+
+input,
+select {
+    background: #0b1220;
+    border: 1px solid #1f2937;
+    border-radius: .6rem;
+    padding: .6rem;
+    color: #e5e7eb;
+    width: 100%
+}
+
+button {
+    border-radius: .6rem;
+    padding: .6rem 1rem
+}

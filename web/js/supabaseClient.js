@@ -1,0 +1,3 @@
+const SUPABASE_URL = "https://bcutrrsgstdrnoubtjie.supabase.co";
+const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJjdXRycnNnc3Rkcm5vdWJ0amllIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTUyOTI4NDEsImV4cCI6MjA3MDg2ODg0MX0.E0-oEK926gdkugffjhuDiXHHz2SLkTMhqKaJHhrGlKs";
+const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
